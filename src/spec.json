@@ -1,0 +1,171 @@
+{
+  "title": "Registro presenze del laboratorio didattico",
+  "description": "Consultazione e inserimento delle presenze, degli orari e delle attività svolte nel laboratorio immaginario Nubi.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Presenze",
+      "description": "Registro giornaliero delle sessioni del laboratorio Nubi.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "8"
+        },
+        {
+          "label": "Sessioni concluse",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Lumo",
+          "09:00",
+          "10:30",
+          "Esperimenti con colori"
+        ],
+        [
+          "12/05/2026",
+          "Vela",
+          "09:05",
+          "10:30",
+          "Esperimenti con colori"
+        ],
+        [
+          "12/05/2026",
+          "Nubi",
+          "10:45",
+          "12:00",
+          "Costruzione di piccoli ponti"
+        ],
+        [
+          "13/05/2026",
+          "Rivo",
+          "09:00",
+          "10:15",
+          "Osservazione di semi"
+        ],
+        [
+          "13/05/2026",
+          "Mira",
+          "09:10",
+          "10:15",
+          "Osservazione di semi"
+        ],
+        [
+          "14/05/2026",
+          "Timo",
+          "14:00",
+          "15:30",
+          "Disegno di mappe immaginarie"
+        ],
+        [
+          "14/05/2026",
+          "Luma",
+          "14:05",
+          "15:30",
+          "Disegno di mappe immaginarie"
+        ],
+        [
+          "15/05/2026",
+          "Vela",
+          "09:00",
+          "10:00",
+          "Giochi di logica"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività svolte",
+      "description": "Elenco delle attività annotate nelle sessioni recenti.",
+      "metrics": [
+        {
+          "label": "Attività diverse",
+          "value": "6"
+        },
+        {
+          "label": "Sessioni con attività completata",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Gruppo",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Esperimenti con colori",
+          "Gruppo Lumo",
+          "Completata"
+        ],
+        [
+          "12/05/2026",
+          "Costruzione di piccoli ponti",
+          "Gruppo Vela",
+          "Completata"
+        ],
+        [
+          "13/05/2026",
+          "Osservazione di semi",
+          "Gruppo Nubi",
+          "Completata"
+        ],
+        [
+          "13/05/2026",
+          "Raccolta di forme naturali",
+          "Gruppo Rivo",
+          "Completata"
+        ],
+        [
+          "14/05/2026",
+          "Disegno di mappe immaginarie",
+          "Gruppo Mira",
+          "Completata"
+        ],
+        [
+          "14/05/2026",
+          "Giochi di logica",
+          "Gruppo Timo",
+          "In corso"
+        ],
+        [
+          "15/05/2026",
+          "Esperimenti con colori",
+          "Gruppo Luma",
+          "Completata"
+        ],
+        [
+          "15/05/2026",
+          "Costruzione di piccoli ponti",
+          "Gruppo Vela",
+          "In preparazione"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Gruppo",
+        "Esito"
+      ]
+    }
+  ]
+}
